@@ -1,4 +1,4 @@
-class Espanso < Formula
+class RustyPstore < Formula
   desc "CLI Passtore cretaeed in RUST"
   homepage "https://github.com/rgraue/rusty-pstore"
   url "https://github.com/rgraue/rusty-pstore/releases/download/V0.1.0/rusty-pstore.tar.gz"
